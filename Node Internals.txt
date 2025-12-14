@@ -1,0 +1,17 @@
+1. What is the Node.js Event Loop? (0.5 Grade)
+=>Manages execution of async callbacks in phases.
+
+2. What is Libuv and What Role Does It Play in Node.js? (0.5 Grade)
+=>C library that handles async I/O, timers, thread pool.
+
+3. How Does Node.js Handle Asynchronous Operations Under the Hood? (0.5 Grade)
+=>Non-blocking operations delegated to OS or thread pool.
+
+4. What is the Difference Between the Call Stack, Event Queue, and Event Loop in Node.js? (0.5 Grade)
+=>Call Stack executes code, Event Queue holds callbacks, Event Loop moves callbacks to stack.
+
+5. What is the Node.js Thread Pool and How to Set the Thread Pool Size? (0.5 Grade)
+=>Handles fs, crypto, dns tasks, Size set via: UV_THREADPOOL_SIZE=4
+
+6. How Does Node.js Handle Blocking and Non-Blocking Code Execution? (0.5 Grade)
+Blocking stops execution, Non-blocking uses callbacks/promises.

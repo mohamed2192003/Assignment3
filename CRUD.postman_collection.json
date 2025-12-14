@@ -1,0 +1,142 @@
+{
+	"info": {
+		"_postman_id": "5e89ecb7-fe07-4e2e-bfe6-ddf44d653154",
+		"name": "CRUD",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40111162"
+	},
+	"item": [
+		{
+			"name": "Add User",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "  {\r\n    \"id\": 5,\r\n    \"name\": \"ali\",\r\n    \"age\": 27,\r\n    \"email\": \"user15555@gmail.com\"\r\n  }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:3001/add-user",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"add-user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update User",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "  {\r\n    \"id\": 1,\r\n    \"name\": \"shawky\",\r\n    \"age\": 22,\r\n    \"email\": \"mohamed@gmail.com\"\r\n  }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:3001/update-user",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"update-user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete User",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":4\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:3001/delete-user",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"delete-user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Users",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:3001/get-all-users",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"get-all-users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get User By Id",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":1\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:3001/get-user-by-id",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"get-user-by-id"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
